@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Training/runtime artifacts that shouldn't be versioned
+*.log
+.DS_Store
+
+# Hugging Face cache (base model weights are downloaded, not committed)
+.cache/
+
+# Personal notes not meant for the repo
+EXPLANATION.md

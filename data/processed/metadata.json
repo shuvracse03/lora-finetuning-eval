@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-12-18T22:26:01.167243",
+  "dataset_hash": "7272e7d799eb",
+  "raw_count": 21,
+  "valid_count": 21,
+  "deduplicated_count": 21,
+  "split_info": {
+    "total": 21,
+    "train": 14,
+    "val": 3,
+    "test": 4,
+    "train_ratio": "66.7%",
+    "val_ratio": "14.3%",
+    "test_ratio": "19.0%",
+    "seed": 42
+  },
+  "distributions": {
+    "category": {
+      "authentication": 5,
+      "performance": 5,
+      "billing": 3,
+      "feature_request": 5,
+      "other": 3
+    },
+    "priority": {
+      "critical": 3,
+      "high": 6,
+      "medium": 7,
+      "low": 5
+    },
+    "team": {
+      "platform": 4,
+      "backend": 8,
+      "frontend": 3,
+      "billing": 3,
+      "support": 3
+    },
+    "sentiment": {
+      "negative": 12,
+      "positive": 4,
+      "neutral": 5
+    },
+    "needs_human_review": {
+      "false": 14,
+      "true": 7
+    }
+  },
+  "seed": 42
+}

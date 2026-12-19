@@ -1,0 +1,121 @@
+{
+  "timestamp": "20261219_021503",
+  "test_set_size": 4,
+  "note": "Models output text classifications, not JSON. Categories extracted by text matching.",
+  "base_model": {
+    "predictions": [
+      {
+        "example_id": 0,
+        "ticket": "Would love to have dark mode for the dashboard. Many users are requesting this.",
+        "true_category": "feature_request",
+        "generated_text": "Feature Request, Subcategory=Dashboard, Priority=High\n\nTitle: Dark Mode Dashboard Feature Request\n\nBody:\n\nI would love to see a feature request for a dark mode dashboard in my application. This would ",
+        "predicted_category": "feature_request",
+        "valid_prediction": true
+      },
+      {
+        "example_id": 1,
+        "ticket": "Users cannot log in after the SSL certificate was rotated yesterday. All employees affected.",
+        "true_category": "authentication",
+        "generated_text": "Policy, Subcategory=Security\n\nThe given text describes a policy that affects users who are unable to log in due to an SSL certificate rotation. This falls under the category of security policies relat",
+        "predicted_category": null,
+        "valid_prediction": false
+      },
+      {
+        "example_id": 2,
+        "ticket": "Dashboard is very slow. Takes 15+ seconds to load. Database queries seem to be the bottleneck.",
+        "true_category": "performance",
+        "generated_text": "Performance, Subcategory=SlowLoad\nThe given text describes a problem with a specific application (Dashboard) that is experiencing slow loading times and high database query loads. Based on this inform",
+        "predicted_category": "performance",
+        "valid_prediction": true
+      },
+      {
+        "example_id": 3,
+        "ticket": "Need ability to schedule reports to email. Currently manual process.",
+        "true_category": "feature_request",
+        "generated_text": "Feature Request\n\nCategory: Feature Request\n\nPriority: High\n\nStatus: Open\n\nDescription:\n\nAs a user, I would like the ability to schedule reports to be sent via email instead of manually. This would all",
+        "predicted_category": "feature_request",
+        "valid_prediction": true
+      }
+    ],
+    "metrics": {
+      "valid_count": 3,
+      "total_count": 4,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "categories": [
+        "authentication",
+        "performance",
+        "billing",
+        "feature_request",
+        "other"
+      ]
+    }
+  },
+  "finetuned_model": {
+    "predictions": [
+      {
+        "example_id": 0,
+        "ticket": "Would love to have dark mode for the dashboard. Many users are requesting this.",
+        "true_category": "feature_request",
+        "generated_text": "Feature Request, Priority=High\n\nSummary: The dashboard is currently in light mode and would greatly benefit from a dark mode feature. Users often request it as well.\n\nPriority: High\nCategory: Feature ",
+        "predicted_category": "feature_request",
+        "valid_prediction": true
+      },
+      {
+        "example_id": 1,
+        "ticket": "Users cannot log in after the SSL certificate was rotated yesterday. All employees affected.",
+        "true_category": "authentication",
+        "generated_text": "Technical, Subcategory=SSL Certificate Rotation\n\nSummary: The company's users are unable to log into their accounts after an SSL certificate has been rotated yesterday. This issue is affecting all emp",
+        "predicted_category": null,
+        "valid_prediction": false
+      },
+      {
+        "example_id": 2,
+        "ticket": "Dashboard is very slow. Takes 15+ seconds to load. Database queries seem to be the bottleneck.",
+        "true_category": "performance",
+        "generated_text": "Performance, Priority=High\n\nSummary: The dashboard is experiencing high performance issues and taking a long time to load due to database queries being the primary cause of this problem. To resolve th",
+        "predicted_category": "performance",
+        "valid_prediction": true
+      },
+      {
+        "example_id": 3,
+        "ticket": "Need ability to schedule reports to email. Currently manual process.",
+        "true_category": "feature_request",
+        "generated_text": "IT, Subcategory=Reporting\n\nPriority: High\n\nDescription:\n\nThe company needs a way to schedule reports to be sent out via email. The current method of scheduling is manual and time-consuming. We need a ",
+        "predicted_category": null,
+        "valid_prediction": false
+      }
+    ],
+    "metrics": {
+      "valid_count": 2,
+      "total_count": 4,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "categories": [
+        "authentication",
+        "performance",
+        "billing",
+        "feature_request",
+        "other"
+      ]
+    }
+  },
+  "comparison": {
+    "improved": [],
+    "regressed": [
+      {
+        "example_id": 3,
+        "ticket": "Need ability to schedule reports to email. Currently manual process.",
+        "true_category": "feature_request",
+        "base_pred": "feature_request",
+        "ft_pred": null,
+        "base_text": "Feature Request\n\nCategory: Feature Request\n\nPriority: High\n\nStatus: Open\n\nDescription:\n\nAs a user, I",
+        "ft_text": "IT, Subcategory=Reporting\n\nPriority: High\n\nDescription:\n\nThe company needs a way to schedule reports"
+      }
+    ],
+    "accuracy_delta": 0.0,
+    "f1_delta": 0.0
+  }
+}

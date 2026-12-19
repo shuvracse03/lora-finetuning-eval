@@ -1,0 +1,15 @@
+{
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "learning_rate": 0.0001,
+  "num_epochs": 3,
+  "batch_size": 1,
+  "max_seq_length": 256,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "seed": 42,
+  "adapter_path": "training/adapter",
+  "training_time_seconds": 145.39455342292786,
+  "training_time_minutes": 2.4232425570487974,
+  "final_loss": 4.517477353413899,
+  "eval_loss": 4.377696514129639
+}
